@@ -1,0 +1,17 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background-color: #f4f4f4;
+  padding: 20px;
+  margin: 15px auto;
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  color: #0077ff;
+}
